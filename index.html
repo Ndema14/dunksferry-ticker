@@ -486,7 +486,7 @@ async function openGame(k,id,silent){
    <div class="upd" style="color:#aab">${esc(short(l))} · ${st.state==='in'?'<span style="color:#ff5a52">● LIVE</span> ':''}${esc(st.detail||st.shortDetail||'')}</div>
    <div class="bug"><div class="t">${tname(a)}</div><div class="s">${pre?'vs':`${esc(a.score)}–${esc(h.score)}`}</div><div class="t">${tname(h)}</div></div>
    ${sit?.downDistanceText&&st.state==='in'?`<div class="upd" style="color:#dde;margin-top:6px">${esc(sit.downDistanceText)}${sit.lastPlay?.text?' · '+esc(sit.lastPlay.text):''}</div>`:''}</div>
-   ${lineScore([a,h].filter(t=>t.team))}${e&&S.odds[id]?`<div class="box"><h3>Current line</h3>${linesBlock(l,e)}</div>`:''}${linesBox(s,a.team?.abbreviation||'Away',h.team?.abbreviation||'Home')}${publicBox(l,id,esc(a.team?.abbreviation||'Away'),esc(h.team?.abbreviation||'Home'))}${leadersBox(s)}${teamStatsBox(s)}${playersBox(s)}
+   ${lineScore([a,h].filter(t=>t.team))}${e&&S.odds[id]?`<div class="box"><h3>Current line</h3>${linesBlock(l,e)}</div>`:''}${linesBox(s,a.team?.abbreviation||'Away',h.team?.abbreviation||'Home')}${leadersBox(s)}${teamStatsBox(s)}${playersBox(s)}
    ${s.gameInfo?.venue?`<p class="fine" style="padding:0 14px 24px">${esc(s.gameInfo.venue.fullName||'')}${s.gameInfo.venue.address?.city?', '+esc(s.gameInfo.venue.address.city):''}</p>`:''}`;
   pane.scrollTop=y;
 }
